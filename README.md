@@ -6,6 +6,8 @@ e apaixonada por ensinar tecnologia na prática. Atuo na interseção entre
 
 ## 📚 Disciplinas que leciono
 
+📂 Materiais das aulas: **[disciplinas-unip](https://github.com/ValeriaKiohara/disciplinas-unip)**
+
 ### 📐 Matemática
 - Geometria Analítica e Vetores
 - Estatística
